@@ -7,7 +7,7 @@ It showcases how intuitive thinking, design, and frontend engineering can come t
 https://mind-to-game-forge.vercel.app  
 
 🔗 **GitHub Repository:**  
-https://github.com/UDaygupta12512/mind-to-game-forge
+https://github.com/UDaygupta12512/mind-to-game-forge-app
 
 ---
 
